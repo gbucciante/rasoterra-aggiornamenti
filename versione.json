@@ -1,8 +1,8 @@
 {
   "ver": "1.71",
   "note": "Aggiornamento automatico",
-  "apk": "https://github.com/gbucciante/rasoterra-aggiornamenti/releases/download/v1.71/Rasoterra_1.71.apk",
+  "apk": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_1.71.apk",
   "sha256": "fe9a08358141a5cb92f23d7cf24f774ec8013a24a1377d2c5be70ab329f16ae6",
-  "pc": "https://github.com/gbucciante/rasoterra-aggiornamenti/releases/download/v1.71/Rasoterra_PC_1.71.zip",
-  "url": "https://github.com/gbucciante/rasoterra-aggiornamenti/releases/latest"
+  "pc": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_PC_1.71.zip",
+  "url": "https://github.com/gbucciante/rasoterra-aggiornamenti/tree/main/scarica"
 }
