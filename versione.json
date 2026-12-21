@@ -1,8 +1,8 @@
 {
-  "ver": "1.71",
-  "note": "Aggiornamento automatico",
-  "apk": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_1.71.apk",
-  "sha256": "fe9a08358141a5cb92f23d7cf24f774ec8013a24a1377d2c5be70ab329f16ae6",
-  "pc": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_PC_1.71.zip",
+  "ver": "1.72",
+  "note": "TV collegata all'hotspot del telefono",
+  "apk": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_1.72.apk",
+  "sha256": "aaab5e60d15c03d81ebe3bdb96c5c71455367ade82805d8f354cff3a87400b4f",
+  "pc": "https://raw.githubusercontent.com/gbucciante/rasoterra-aggiornamenti/main/scarica/Rasoterra_PC_1.72.zip",
   "url": "https://github.com/gbucciante/rasoterra-aggiornamenti/tree/main/scarica"
 }
